@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== SEO básico: edita estas líneas con tus datos ===== -->
+  <title>Tu Nombre · Desarrollador Full Stack</title>
+  <meta name="description" content="Portafolio de Tu Nombre, desarrollador Full Stack con React y Node.js. Proyectos, habilidades y contacto." />
+  <meta name="author" content="Tu Nombre" />
+  <link rel="canonical" href="https://tunombre.dev/" />
+
+  <!-- Vista previa al compartir el enlace (LinkedIn, WhatsApp, X…) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tu Nombre · Desarrollador Full Stack" />
+  <meta property="og:description" content="Proyectos, habilidades y contacto." />
+  <meta property="og:url" content="https://tunombre.dev/" />
+  <meta property="og:image" content="https://tunombre.dev/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- ======================================================== -->
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Aplica el tema guardado antes de pintar (evita parpadeo) -->
+  <script>
+    (function () {
+      var t = localStorage.getItem("tema");
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "oscuro" : "claro";
+      document.documentElement.dataset.tema = t;
+    })();
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <nav class="nav contenedor" aria-label="Principal">
+      <a href="#inicio" class="logo" id="logo">TN</a>
+
+      <ul class="nav__links" id="menu">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <div class="nav__acciones">
+        <button class="icono-btn" id="btn-tema" aria-label="Cambiar tema claro/oscuro"></button>
+        <button class="icono-btn nav__toggle" id="btn-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="principal">
+    <!-- INICIO -->
+    <section class="hero contenedor" id="inicio">
+      <div class="hero__texto">
+        <p class="etiqueta-disponible" id="hero-disponible" hidden><span class="punto"></span>Disponible para trabajar</p>
+        <h1>Hola, soy <span class="acento" id="hero-nombre"></span></h1>
+        <p class="hero__rol" id="hero-rol"></p>
+        <p class="hero__ubicacion" id="hero-ubicacion"></p>
+        <div class="hero__botones">
+          <a href="#proyectos" class="btn btn--primario">Ver proyectos</a>
+          <a href="#" class="btn btn--secundario" id="hero-cv" download></a>
+        </div>
+        <div class="redes" id="hero-redes"></div>
+      </div>
+      <div class="hero__foto">
+        <img id="hero-foto" src="" alt="" width="320" height="320" />
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section class="seccion contenedor revelar" id="sobre-mi">
+      <h2 class="seccion__titulo"><span class="num">01.</span> Sobre mí</h2>
+      <div class="sobre-mi" id="sobre-mi-texto"></div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="seccion contenedor revelar" id="proyectos">
+      <h2 class="seccion__titulo"><span class="num">02.</span> Proyectos</h2>
+      <div class="proyectos" id="lista-proyectos"></div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="seccion contenedor revelar" id="habilidades">
+      <h2 class="seccion__titulo"><span class="num">03.</span> Habilidades</h2>
+      <div class="habilidades" id="lista-habilidades"></div>
+    </section>
+
+    <!-- EXPERIENCIA Y FORMACIÓN -->
+    <section class="seccion contenedor revelar" id="experiencia">
+      <h2 class="seccion__titulo"><span class="num">04.</span> Experiencia y formación</h2>
+      <div class="trayectoria">
+        <div>
+          <h3 class="trayectoria__sub">Experiencia</h3>
+          <ol class="linea-tiempo" id="lista-experiencia"></ol>
+        </div>
+        <div>
+          <h3 class="trayectoria__sub">Formación y certificaciones</h3>
+          <ol class="linea-tiempo" id="lista-formacion"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="seccion contenedor revelar" id="contacto">
+      <h2 class="seccion__titulo"><span class="num">05.</span> Contacto</h2>
+      <div class="contacto">
+        <div class="contacto__info">
+          <p class="contacto__intro">¿Tienes una oferta, un proyecto o simplemente quieres conversar? Escríbeme y te respondo pronto.</p>
+          <ul class="contacto__links" id="lista-contacto"></ul>
+        </div>
+        <form class="formulario" id="formulario" novalidate>
+          <label>Nombre
+            <input type="text" name="nombre" required autocomplete="name" />
+          </label>
+          <label>Correo
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+          <label>Mensaje
+            <textarea name="mensaje" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn btn--primario">Enviar mensaje</button>
+          <p class="formulario__estado" id="form-estado" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie contenedor">
+    <p>© <span id="anio"></span> <span id="pie-nombre"></span> · Hecho con HTML, CSS y JavaScript</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
