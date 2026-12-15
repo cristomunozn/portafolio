@@ -41,11 +41,11 @@ const PORTAFOLIO = {
       titulo: "Finanz App · Finanzas personales",
       imagen: "assets/proyectos/placeholder.svg",   // TODO: captura de la app
       problema:
-        "App móvil y web para controlar tus gastos sin esfuerzo: registras un movimiento solo con monto y categoría, y te dice cuánto puedes gastar por día hasta tu próximo pago, cómo terminarás el período, y te ayuda a cumplir metas de ahorro con rachas diarias.",
-      tecnologias: ["TypeScript", "React Native", "Expo", "Node.js", "Express", "PostgreSQL", "API REST", "Docker"],
+        "App móvil y web para controlar tus gastos sin esfuerzo: registras un movimiento solo con monto y categoría, y te dice cuánto puedes gastar hoy hasta tu próximo pago. Incluye metas de ahorro, rachas, estadísticas por categoría y mes, y exportación a CSV para analizar los datos en Power BI.",
+      tecnologias: ["TypeScript", "React Native", "Node.js", "Express", "PostgreSQL", "API REST", "Docker", "GitHub Actions", "Vitest"],
       aprendizaje:
-        "Diseñé el backend en capas (rutas, controladores, servicios y repositorios) con el patrón repositorio, lo que permite cambiar entre PostgreSQL y almacenamiento en memoria sin tocar la lógica de negocio.",
-      demo: "",
+        "Diseñé el backend en capas con el patrón repositorio (PostgreSQL o memoria sin tocar la lógica) y armé un pipeline de CI que corre 47 tests contra PostgreSQL real, prueba la imagen Docker y publica la demo web automáticamente.",
+      demo: "https://cristomunozn.github.io/finanz-app/",
       repo: "https://github.com/cristomunozn/finanz-app",
     },
     {
