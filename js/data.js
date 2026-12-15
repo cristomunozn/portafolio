@@ -39,7 +39,7 @@ const PORTAFOLIO = {
   proyectos: [
     {
       titulo: "Finanz App · Finanzas personales",
-      imagen: "assets/proyectos/placeholder.svg",   // TODO: captura de la app
+      imagen: "assets/proyectos/finanz-app.jpg",
       problema:
         "App móvil y web para controlar tus gastos sin esfuerzo: registras un movimiento solo con monto y categoría, y te dice cuánto puedes gastar hoy hasta tu próximo pago. Incluye metas de ahorro, rachas, estadísticas por categoría y mes, y exportación a CSV para analizar los datos en Power BI.",
       tecnologias: ["TypeScript", "React Native", "Node.js", "Express", "PostgreSQL", "API REST", "Docker", "GitHub Actions", "Vitest"],
