@@ -5,14 +5,14 @@
    ========================================================================== */
 
 :root {
-  --acento: #4f46e5;
-  --acento-hover: #4338ca;
-  --acento-suave: #eef2ff;
-  --fondo: #fafafa;
+  --acento: #2f7d5b;          /* verde salvia */
+  --acento-hover: #25664a;
+  --acento-suave: #edf7f1;    /* verde menta pastel */
+  --fondo: #f6faf7;
   --superficie: #ffffff;
   --texto: #18181b;
   --texto-suave: #52525b;
-  --borde: #e4e4e7;
+  --borde: #dce8e0;
   --sombra: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px rgb(0 0 0 / 0.06);
   --verde: #16a34a;
 
@@ -23,9 +23,9 @@
 }
 
 [data-tema="oscuro"] {
-  --acento: #818cf8;
-  --acento-hover: #a5b4fc;
-  --acento-suave: rgb(129 140 248 / 0.12);
+  --acento: #9fdcbc;          /* menta pastel */
+  --acento-hover: #bfe9d2;
+  --acento-suave: rgb(159 220 188 / 0.12);
   --fondo: #0b0b0f;
   --superficie: #16161d;
   --texto: #f4f4f5;
