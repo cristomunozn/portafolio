@@ -1,60 +1,47 @@
-# Mi portafolio
+# Portafolio · Cristóbal Muñoz Neira
 
-Portafolio personal hecho con **HTML, CSS y JavaScript puro**. No necesita instalar nada ni compilar.
+Mi portafolio personal como Ingeniero en Informática y desarrollador web y de datos.
+
+**Sitio en vivo:** https://cristomunozn.github.io/portafolio/
+
+## Proyectos destacados
+
+| Proyecto | Stack | Demo |
+|---|---|---|
+| [Finanz App](https://github.com/cristomunozn/finanz-app): finanzas personales | TypeScript, React Native, Node.js, PostgreSQL, Docker | [Ver demo](https://cristomunozn.github.io/finanz-app/) |
+| [CorteYa](https://github.com/cristomunozn/corteya): reservas para barbería | Java, Spring Boot, React, PostgreSQL, Docker | [Ver demo](https://cristomunozn.github.io/corteya/) |
+| [Duelo Austral](https://github.com/cristomunozn/duelo-austral): juego de cartas | Godot 4, GDScript, Android | [Jugar](https://cristomunozn.github.io/duelo-austral/) |
+
+## Sobre el sitio
+
+Hecho con **HTML, CSS y JavaScript puro**, sin frameworks ni paso de compilación.
+
+- **Contenido separado de la presentación:** todo el texto (proyectos, habilidades, experiencia, contacto) vive en `js/data.js`, y `js/main.js` arma la página a partir de esos datos.
+- **Tema claro y oscuro:** respeta la preferencia del sistema, guarda la elección y la aplica antes de pintar para que la página no parpadee.
+- **Accesible:** HTML semántico, enlace para saltar al contenido, navegación por teclado y animaciones que se desactivan con `prefers-reduced-motion`.
+- **Responsive:** diseño con CSS Grid y `clamp()` que se adapta del celular al escritorio.
+- **SEO:** metadatos y Open Graph para buscadores y para la vista previa al compartir el enlace.
+- **Formulario de contacto:** envía con Formspree o, si no está configurado, abre el correo del visitante.
 
 ## Estructura
 
 ```
-index.html            → estructura de la página + SEO (título, descripción, imagen al compartir)
-css/styles.css        → estilos (colores en las variables de :root)
-js/data.js            → TODO el contenido: nombre, proyectos, habilidades, experiencia, contacto
-js/main.js            → arma la página a partir de data.js (normalmente no se toca)
-assets/
-  avatar.svg          → foto de ejemplo (cámbiala por la tuya)
-  favicon.svg         → ícono de la pestaña
-  proyectos/          → capturas o GIF de tus proyectos
-  cv.pdf              → tu CV (agrégalo, el botón "Descargar CV" apunta aquí)
-  og-image.png        → imagen al compartir el enlace (agrégala, 1200x630)
+index.html        Estructura de la página y metadatos
+css/styles.css    Estilos y paleta (variables CSS para tema claro y oscuro)
+js/data.js        Contenido del portafolio
+js/main.js        Renderizado, tema, menú móvil, animaciones y formulario
+assets/           Foto, CV, favicon y capturas de los proyectos
 ```
 
-## Cómo personalizarlo
-
-1. **Contenido**: edita `js/data.js`. Está comentado sección por sección.
-2. **Foto**: guarda tu foto como `assets/foto.jpg` (cuadrada) y cambia `foto: "assets/foto.jpg"` en `data.js`.
-3. **Proyectos**: pon una captura de cada uno en `assets/proyectos/` (ej. `reservaya.png`, 1280x800) y actualiza `imagen` en `data.js`. Deja entre 3 y 6.
-4. **CV**: copia tu CV a `assets/cv.pdf`.
-5. **SEO**: en `index.html`, dentro de `<head>`, cambia "Tu Nombre", la descripción y `https://tunombre.dev/` por tu dominio real.
-6. **Imagen para redes**: crea una imagen de 1200x630 (en Figma o Canva) con tu nombre y rol, y guárdala como `assets/og-image.png`.
-7. **Colores**: cambia `--acento` en `css/styles.css` (busca paletas en coolors.co).
-8. **Formulario (opcional)**: crea un formulario gratis en [formspree.io](https://formspree.io) y pega su ID en `contacto.formspreeId`. Sin ID, el formulario abre el correo del visitante.
-
-## Verlo en tu computador
-
-Abre `index.html` con doble clic, o sirve la carpeta:
+## Ejecutar en local
 
 ```bash
 python3 -m http.server 8000
-# luego abre http://localhost:8000
+# abrir http://localhost:8000
 ```
 
-## Publicarlo gratis
+Se publica automáticamente con GitHub Pages desde la rama `main`.
 
-**Opción A: GitHub Pages**
-1. Crea un repositorio en GitHub (ej. `portafolio` o `tu-usuario.github.io`) y sube esta carpeta.
-2. En el repo: *Settings → Pages → Source: Deploy from a branch → main / (root)*.
-3. Quedará en `https://tu-usuario.github.io/portafolio/`.
+## Contacto
 
-**Opción B: Vercel o Netlify** (se actualiza solo con cada `git push`)
-1. Sube la carpeta a GitHub.
-2. Entra a vercel.com o netlify.com con tu cuenta de GitHub → *New Project* → elige el repo.
-3. No hay comando de build: deja todo por defecto y publica.
-
-**Dominio propio**: compra `tunombre.dev` o `tunombre.cl` (en NIC Chile) y conéctalo desde el panel de Vercel/Netlify (*Domains*).
-
-## Lista antes de compartirlo
-
-- [ ] Reemplacé todos los textos de ejemplo ("Tu Nombre", "tu-usuario", proyectos de ejemplo)
-- [ ] Cada proyecto tiene captura, demo funcionando y repo con un buen README
-- [ ] Lo probé en el celular
-- [ ] Revisé el puntaje en Lighthouse (Chrome → F12 → Lighthouse)
-- [ ] Puse el enlace en mi CV, LinkedIn (sección *Destacados*) y README de perfil de GitHub
+[LinkedIn](https://www.linkedin.com/in/cristobal-muñoz-04366a32a) · [GitHub](https://github.com/cristomunozn) · cristo.munozn@gmail.com
