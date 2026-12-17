@@ -12,13 +12,13 @@ const PORTAFOLIO = {
   nombre: "Cristóbal Muñoz",
   rol: "Ingeniero en Informática · Desarrollador web y datos",
   ubicacion: "Santiago, Chile · Disponible remoto",
-  foto: "assets/avatar.svg",          // Reemplaza por assets/foto.jpg (cuadrada, ~600x600)
+  foto: "assets/foto.jpg",            // Foto de perfil cuadrada (800x800)
   cv: "assets/CV_Cristobal_Munoz_Neira.pdf",
   disponible: true,                   // true = muestra "Disponible para trabajar"
 
   // ---------- SOBRE MÍ (3 o 4 líneas) ----------
   sobreMi: [
-    "Soy Ingeniero en Informática (Duoc UC) con experiencia en desarrollo web, análisis de datos y soporte de sistemas. Trabajo con JavaScript, React, SQL Server y Power BI, y también desarrollo aplicaciones de escritorio con Electron.",
+    "Soy Ingeniero en Informática con experiencia en desarrollo web, análisis de datos y soporte de sistemas. Trabajo con JavaScript, React, SQL Server y Power BI, y también desarrollo aplicaciones de escritorio con Electron.",
     "Me motiva automatizar procesos que hoy se hacen a mano: en mi pasantía en la Dirección de Educación Pública digitalicé formularios y construí métricas en Power BI para apoyar la toma de decisiones.",
   ],
   buscando: "Busco un rol como desarrollador web (full stack o frontend) o en áreas de datos, en un equipo donde pueda aportar desde el primer día y seguir creciendo.",
@@ -49,6 +49,28 @@ const PORTAFOLIO = {
       repo: "https://github.com/cristomunozn/finanz-app",
     },
     {
+      titulo: "CorteYa · Reservas para barbería",
+      imagen: "assets/proyectos/corteya.jpg",
+      problema:
+        "Sistema web de reservas: el cliente elige servicio, barbero y hora en menos de un minuto y recibe un código para consultar o cancelar su cita sin crear cuenta. El barbero tiene un panel protegido con la agenda del día por barbero y estadísticas mensuales de reservas, ingresos y cancelaciones.",
+      tecnologias: ["Java", "Spring Boot", "Spring Security", "JPA / Hibernate", "PostgreSQL", "Flyway", "React", "Bootstrap 5", "JUnit", "Docker", "GitHub Actions"],
+      aprendizaje:
+        "Evité las dobles reservas con un bloqueo pesimista en la base de datos y lo comprobé con un test de concurrencia de 6 hilos. La CI corre los tests contra H2 y PostgreSQL real y levanta todo con Docker Compose antes de publicar la demo.",
+      demo: "https://cristomunozn.github.io/corteya/",
+      repo: "https://github.com/cristomunozn/corteya",
+    },
+    {
+      titulo: "Duelo Austral · Juego de cartas",
+      imagen: "assets/proyectos/duelo-austral.jpg",
+      problema:
+        "Juego de cartas coleccionables para móvil con leyendas, próceres y personajes populares de Chile. Partidas de 6 turnos contra una IA en tres lugares con efectos propios, 36 cartas en 4 rarezas, sobres, colección y armado de mazos. Las cartas se agregan editando un JSON validado, sin tocar código. Se juega en el navegador o como APK de Android.",
+      tecnologias: ["Godot 4", "GDScript", "Android", "IA de juego", "JSON", "Testing", "GitHub Actions"],
+      aprendizaje:
+        "Separé las reglas de la interfaz para que una partida se pueda copiar y simular: la IA prueba cada jugada sobre copias, y un simulador de cientos de partidas me sirvió para balancear las cartas. La CI corre los tests, juega una partida completa usando la interfaz y publica la versión web y el APK.",
+      demo: "https://cristomunozn.github.io/duelo-austral/",
+      repo: "https://github.com/cristomunozn/duelo-austral",
+    },
+    {
       titulo: "VisitaSegura · Registro de visitas con QR",
       imagen: "assets/proyectos/placeholder.svg",   // TODO: captura o modelo de datos
       problema:
@@ -63,9 +85,9 @@ const PORTAFOLIO = {
 
   // ---------- HABILIDADES (agrupadas, sin porcentajes) ----------
   habilidades: [
-    { grupo: "Lenguajes y frameworks", items: ["JavaScript", "TypeScript", "Python", "HTML5", "CSS3", "React", "React Native", "Node.js", "Express", "Electron", "Spring Boot", "Bootstrap 5"] },
+    { grupo: "Lenguajes y frameworks", items: ["JavaScript", "TypeScript", "Java", "Python", "HTML5", "CSS3", "React", "React Native", "Node.js", "Express", "Electron", "Spring Boot", "Bootstrap 5"] },
     { grupo: "Datos", items: ["SQL Server", "PostgreSQL", "SQLite", "Modelado de bases de datos", "Power BI"] },
-    { grupo: "Herramientas", items: ["Git", "GitHub", "Linux", "Docker", "AWS (básico)", "DevOps (básico)", "Android Studio"] },
+    { grupo: "Herramientas", items: ["Git", "GitHub", "Linux", "Docker", "Godot", "AWS (básico)", "DevOps (básico)", "Android Studio"] },
     { grupo: "Desarrollo", items: ["APIs REST", "Arquitectura MVC", "Arquitectura de aplicaciones", "UX/UI", "Testing", "Scrum"] },
     { grupo: "Competencias", items: ["Liderazgo", "Trabajo en equipo", "Resolución de conflictos", "Aprendizaje continuo"] },
   ],
